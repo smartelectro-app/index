@@ -1,0 +1,7 @@
+{
+  "app": "Smart Electro",
+  "version": 1,
+  "products": [],
+  "settings": { "theme": "dark" },
+  "invoice": { "customer": {}, "items": [] }
+}
